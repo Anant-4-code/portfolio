@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anant Rai | Portfolio</title>
+  <meta name="description" content="Anant Rai's personal portfolio: Full Stack Developer, AI Enthusiast, Android App Builder. Projects, research, resume, and contact."/>
+  <meta property="og:title" content="Anant Rai | Portfolio"/>
+  <meta property="og:description" content="Crafting Digital Systems that Think, Sense, and Solve."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content=""/>
+  <meta property="og:image" content="assets/profile.jpg"/>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <nav aria-label="Main Navigation">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle dark/light mode"><i class="fa-solid fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" aria-label="Hero Section">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="tagline">FULL STACK DEVELOPER</div>
+        <h1>Hi, I'm <span class="highlight">Anant Rai</span><br/>Web Developer</h1>
+        <div class="desc">
+          I build exceptional digital experiences that are fast, accessible, visually appealing, and responsive. Even if you don't know what those words mean, I got you covered!
+        </div>
+        <div class="hero-cta">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/profile.png" alt="Anant Rai profile photo"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" aria-label="About Me">
+    <h2>Who is Anant Rai?</h2>
+    <div class="about-content">
+      <div class="about-photo">
+        <img src="assets/profile.png" alt="Anant Rai profile photo"/>
+      </div>
+      <div class="about-bio">
+        <p>Hello! I’m Anant Rai, a passionate software developer and tech enthusiast from Nashik, Maharashtra. I build things that merge code, electronics, and intelligence into real-world problem-solving tools. Whether it’s a responsive website, an Android app, or an AI-enhanced system — I love creating technology that makes life smarter and easier.</p>
+        <p>Currently, I’m pursuing a B.Sc in Computer Science from Ashoka Centre for Business & Computer Studies, affiliated with Savitribai Phule Pune University. I’m also exploring the exciting intersections of AI, robotics, and IoT to shape future-ready solutions.</p>
+        <p>Outside the screen, I’ve won awards for research, led development projects, and collaborated on innovative tech ideas. My vision is to bridge software and hardware, making tech that not only computes — but connects, senses, and learns.</p>
+        <ul class="quick-facts">
+          <li><i class="fa-solid fa-graduation-cap"></i> 12th (HSC) – HPT Arts & RYK Science College (2022–2024)</li>
+          <li><i class="fa-solid fa-graduation-cap"></i> B.Sc CS – Ashoka College, SPPU (2024–2027)</li>
+          <li><i class="fa-solid fa-trophy"></i> Winner – 1st Prize, Intercollegiate Research Paper (2025)</li>
+          <li><i class="fa-solid fa-laptop-code"></i> Built 6+ full-stack/mobile apps</li>
+          <li><i class="fa-solid fa-microchip"></i> Skills in AI, ML, IoT, Python, React, Kotlin, MERN stack</li>
+          <li><i class="fa-solid fa-certificate"></i> Certified in NumPy, Full Stack Web Dev, Data Science</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" aria-label="Skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category"><h3>Languages</h3><p>C, C++, Python, Java, JavaScript</p></div>
+      <div class="skill-category"><h3>Frontend</h3><p>HTML5, CSS3, Bootstrap, Tailwind, React.js</p></div>
+      <div class="skill-category"><h3>Backend</h3><p>Node.js, Express.js, Django</p></div>
+      <div class="skill-category"><h3>Mobile Dev</h3><p>Kotlin, Android Studio</p></div>
+      <div class="skill-category"><h3>Databases</h3><p>MongoDB, MySQL, Firebase</p></div>
+      <div class="skill-category"><h3>Tools</h3><p>Git, GitHub, VS Code, Postman, Figma</p></div>
+      <div class="skill-category"><h3>Concepts</h3><p>REST APIs, UI/UX, OOP, Responsive Design</p></div>
+      <div class="skill-category"><h3>Interests</h3><p>AI, ML, IoT, Robotics, Electronics</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" aria-label="Projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="assets/weather-app.png" alt="Weather App screenshot"/>
+        <h3>Weather App</h3>
+        <p>Real-time app fetching accurate weather data from OpenWeatherMap API using location input.</p>
+        <p class="tech-stack">Tech: React, JavaScript, REST API</p>
+        <a href="#" class="btn">GitHub</a>
+        <a href="#" class="btn">Live Demo</a>
+      </div>
+      <div class="project-card">
+        <img src="assets/memory-flip.png" alt="Memory Flip Game screenshot"/>
+        <h3>Memory Flip Game</h3>
+        <p>Card-matching game with scoring, built using React hooks and CSS animations.</p>
+        <p class="tech-stack">Tech: React.js, Tailwind CSS</p>
+        <a href="#" class="btn">GitHub</a>
+        <a href="#" class="btn">Demo</a>
+      </div>
+      <!-- Add more project cards as needed -->
+    </div>
+  </section>
+
+  <!-- Research Highlight -->
+  <section id="research" aria-label="Research Highlight">
+    <h2>Research Highlight</h2>
+    <div class="research-card">
+      <span class="badge"><i class="fa-solid fa-trophy"></i> 1st Prize – Intercollegiate Research Competition (2025)</span>
+      <h3>Integrating Operations Research Methodologies in Healthcare</h3>
+      <blockquote>
+        Developed an AI-augmented operations research model to optimize emergency healthcare systems. Inspired by logistics in Blinkit and Amazon, and driven by challenges in rural hospitals, the model uses linear programming, simulation, and predictive analytics to support better health infrastructure.
+      </blockquote>
+      <a href="#" class="btn">Download Full Paper (PDF)</a>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" aria-label="Certifications">
+    <h2>Certifications</h2>
+    <div class="certifications-row">
+      <div class="cert-card">
+        <span class="cert-icon"><i class="fa-solid fa-certificate"></i></span>
+        <h3>NumPy Mastery</h3>
+        <p>Udemy</p>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon"><i class="fa-solid fa-certificate"></i></span>
+        <h3>Full Stack Web Dev</h3>
+        <p>HTML, CSS, JS, PHP</p>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon"><i class="fa-solid fa-certificate"></i></span>
+        <h3>Data Science Essentials</h3>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon"><i class="fa-solid fa-certificate"></i></span>
+        <h3>Full Stack Crash Course</h3>
+        <p>Bootstrap + JavaScript</p>
+      </div>
+      <!-- Add more cert cards as needed -->
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume" aria-label="Resume">
+    <h2>Resume</h2>
+    <div class="resume-content">
+      <iframe src="assets/resume.pdf" title="Anant Rai Resume" width="100%" height="400px"></iframe>
+      <a href="assets/resume.pdf" class="btn" download>📄 Download Resume (PDF)</a>
+      <ul class="achievements">
+        <li>✅ Built 6+ deployed projects</li>
+        <li>🧠 Research paper winner</li>
+        <li>🎓 Certified across AI & Dev tools</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-label="Contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form" action="#" method="POST" aria-label="Contact Form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <div class="contact-info">
+      <p><i class="fa-solid fa-envelope"></i> anantrai0809@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +91 86240 43412</p>
+      <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/anant-rai-a79565312" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+      <p><i class="fab fa-github"></i> <a href="https://github.com/Anant-4-code" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-social">
+      <a href="https://github.com/Anant-4-code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/in/anant-rai-a79565312" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:anantrai0809@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>&copy; 2024 Anant Rai. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
